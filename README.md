@@ -7,6 +7,20 @@
 
 <h3>Software Developer | SQL Developer | Web Development | AI & ML Enthusiast</h3>
 
+<hr>
+<div align="center">
+
+  <h3>👀 Profile Visitors</h3>
+
+  <img
+    src="https://komarev.com/ghpvc/?username=nagmodepankaj05&label=PROFILE+VIEWS&color=8b5cf6&style=for-the-badge"
+    alt="Profile Views"
+  />
+
+</div>
+
+<hr>
+
 <p>
   I enjoy turning ideas into practical applications, solving problems, and learning technologies that help me build better software.
 </p>
