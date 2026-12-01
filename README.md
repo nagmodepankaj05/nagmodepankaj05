@@ -6,22 +6,6 @@
 </a>
 
 <h3>Software Developer | SQL Developer | Web Development | AI & ML Enthusiast</h3>
-
-<hr>
-
-<br/>
-
-<div align="center">
-
-  <h3>👁️ Profile Visitors</h3>
-
-  <img
-    src="https://komarev.com/ghpvc/?username=nagmodepankaj05&label=TOTAL+PROFILE+VIEWS&color=8b5cf6&style=for-the-badge"
-    alt="Total Profile Views"
-  />
-
-</div>
-
 <hr>
 
 <p>
@@ -38,6 +22,14 @@
   <a href="https://leetcode.com/u/nagmode_pankaj_05/">
     <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
+  <div align="center">
+  <h3>👁️ Profile Visitors</h3>
+  <img
+    src="https://komarev.com/ghpvc/?username=nagmodepankaj05&label=TOTAL+PROFILE+VIEWS&color=8b5cf6&style=for-the-badge"
+    alt="Total Profile Views"
+  />
+</div>
+
 </p>
 
 <p><b>🔥 Learn. Build. Deploy.</b></p>
