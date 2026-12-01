@@ -8,13 +8,16 @@
 <h3>Software Developer | SQL Developer | Web Development | AI & ML Enthusiast</h3>
 
 <hr>
+
+<br/>
+
 <div align="center">
 
-  <h3>👀 Profile Visitors</h3>
+  <h3>👁️ Profile Visitors</h3>
 
   <img
-    src="https://komarev.com/ghpvc/?username=nagmodepankaj05&label=PROFILE+VIEWS&color=8b5cf6&style=for-the-badge"
-    alt="Profile Views"
+    src="https://komarev.com/ghpvc/?username=nagmodepankaj05&label=TOTAL+PROFILE+VIEWS&color=8b5cf6&style=for-the-badge"
+    alt="Total Profile Views"
   />
 
 </div>
