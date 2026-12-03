@@ -88,13 +88,23 @@
 
 <hr>
 
-## 📊 GitHub Analytics
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nagmodepankaj05&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagmodepankaj05&layout=compact&hide_border=true&theme=tokyonight" />
+<!--
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=nagmodepankaj05&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight"
+    alt="GitHub Stats"
+  />
+-->
+  <!--
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagmodepankaj05&layout=compact&langs_count=9&hide_border=true&theme=tokyonight"
+    alt="Top Languages"
+  /> -->
 
 <br/>
 
